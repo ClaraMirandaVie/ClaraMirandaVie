@@ -108,7 +108,7 @@ A browser-based Snake game developed with HTML, CSS and JavaScript.
 Featuring multiple game modes, difficulty levels, keyboard controls, a timer and different gameplay experiences.
 
 <p>
-  <a href="https://claramirandavie.github.io/snake.exe-1.2/">
+  <a href="https://claramirandavie.github.io/snake.exe-1.3/">
     <img src="https://img.shields.io/badge/PLAY_THE_GAME-E8A0B5?style=flat-square&logoColor=black" alt="Play the game"/>
   </a>
   <a href="https://github.com/ClaraMirandaVie">
