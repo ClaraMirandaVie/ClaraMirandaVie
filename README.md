@@ -192,8 +192,6 @@ Technical Diploma in Web Systems Development.
 
 <h2>05 / BEYOND TECHNOLOGY</h2>
 
-<h1><i>Curiosity has no boundaries.</i></h1>
-
 Things that inspire the way I think, create and explore.
 
 | FIELD | INTERESTS |
@@ -207,28 +205,4 @@ Things that inspire the way I think, create and explore.
 
 <hr>
 
-<!-- ==================== 06 / CONTACT ================== -->
-
-<a name="contact"></a>
-
-<h2>06 / CONTACT</h2>
-
-<h1><i>Let's connect.</i></h1>
-
-Open to internship opportunities, creative collaborations and new connections.
-
-<p>
-  <a href="mailto:claramiranda.vieira@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-222222?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
 <hr>
-
-<p align="center">
-  <sub>CLARA MIRANDA VIEIRA — DIGITAL ARCHIVE</sub>
-  <br>
-  <sub>Always learning. Always creating.</sub>
-</p>
-
-<!-- ==================== END OF FILE =================== -->
