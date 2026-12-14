@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner3.png" width="100%" alt="Clara Miranda Vieira — Digital Archive"/>
+  <img src="banner.png" width="100%" alt="Clara Miranda Vieira — Digital Archive"/>
 </p>
 
 <p align="center">
